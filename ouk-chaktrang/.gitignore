@@ -1,4 +1,13 @@
 node_modules/
 dist/
 .generated/
+public/vendor/
 .env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+*.log
+.DS_Store
+Thumbs.db

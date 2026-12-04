@@ -10,11 +10,19 @@
     "test:rooms": "node tests/rooms.test.mjs",
     "test:comments": "node tests/comments.test.mjs",
     "test:profile": "node tests/profile.test.mjs",
-    "test:mobile": "node tests/mobile.test.mjs"
+    "test:mobile": "node tests/mobile.test.mjs",
+    "test:guide": "node tests/guide.test.mjs",
+    "test:coach": "node tests/coach.test.mjs",
+    "test:accounts": "node tests/accounts.test.mjs",
+    "test:account-flow": "node tests/account-flow.test.mjs",
+    "test:lobby": "node tests/lobby.test.mjs"
   },
   "devDependencies": {
     "drizzle-kit": "^0.31.0",
     "drizzle-orm": "^0.44.0",
     "esbuild": "^0.25.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.117.3"
   }
 }
