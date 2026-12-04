@@ -1,0 +1,17 @@
+{
+  "name": "Ouk Chaktrang",
+  "release": 28,
+  "source_commit": "fc8872c23490e21826d7d9145078f973add238c3",
+  "export_date": "2026-10-27",
+  "live_url": "https://ouk-chaktrang.leakhenamae22.chatgpt.site/",
+  "runtime_source_unchanged": true,
+  "export_only_changes": [
+    "README.md",
+    ".gitignore",
+    "docs/historical-readme.md",
+    "wrangler.jsonc.example",
+    "SOURCE_VERSION.json"
+  ],
+  "includes_live_database": false,
+  "includes_secrets": false
+}
